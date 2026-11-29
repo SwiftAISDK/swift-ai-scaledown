@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-scaledown",
-  "version": "1.1.0",
-  "releaseID": "weekly-upstream-20261122",
+  "version": "1.1.1",
+  "releaseID": "weekly-upstream-20261129",
   "source": {
-    "commit": "73e28c7d4106338c3030bc36700c5922aeb2ebd9",
-    "baseCommit": "73e28c7d4106338c3030bc36700c5922aeb2ebd9",
+    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
     "workingTree": false,
-    "inputsSHA256": "5b64cfae284ecf9a081f1c08d5b5dff83915b3c57b62669a3408e51a52961cb5"
+    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
   },
   "dependencies": [
     {
@@ -17,29 +17,29 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261122",
-      "notes": "Return an explicit empty list and empty item metadata from native extraction when no list items match. The core extraction facade normalizes it to a missing value. Reviewed npm: @ai-sdk/scaledown 3.0.1 to 3.0.3. Offline validation passed: node Scripts/test-packages.mjs (56 packages, 3672 owning tests and 1760 compatibility tests), generation, tooling, isolation, and version selection. See Docs/Archive/WeeklyUpstreamAudit20261122.md for retained gaps. Paid provider calls were skipped.",
-      "compatibility": "Low-level extraction callers can distinguish an empty list from a missing field. Requires SwiftAI Core 1.7.0 for facade normalization."
+      "id": "weekly-upstream-20261129",
+      "notes": "Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/scaledown 3.0.3 to 3.0.5. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
+      "compatibility": "Source-compatible request identity refresh."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-scaledown",
   "upstream": [
     {
       "name": "@ai-sdk/scaledown",
-      "reviewedVersion": "3.0.3",
+      "reviewedVersion": "3.0.5",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-scaledown/Porting/upstream-tests.json; ScaleDownDecisionUpstreamTests.swift; ScaleDownExtractionUpstreamTests.swift; ScaleDownNativeTests.swift; 2026-11-22 delta: Docs/Archive/WeeklyUpstreamAudit20261122.json",
+      "evidence": "Packages/swift-ai-scaledown/Porting/upstream-tests.json; ScaleDownDecisionUpstreamTests.swift; ScaleDownExtractionUpstreamTests.swift; ScaleDownNativeTests.swift; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
       "reviewStatus": "reviewed",
-      "archiveIntegrity": "sha512-xDvmKX4rHSF3gg8SQbZrAvsvO6xE9hCEtelBNJkEiV6uw6Kbj7nW9sH6lTVZhGPUgQ3hgPkoa7h+nvQ93qFu6g==",
-      "sourceRef": "npm:@ai-sdk/scaledown@3.0.3",
-      "testRef": "3dad57f204c7332178d28c3467c7311875b66a3e",
+      "archiveIntegrity": "sha512-ng5OVy0/81Qlqo4ANRpjz17wIUDYa2oE30RCl8AqtKUQytYEIHzkOBscSAMQnz0/oG4uzGDR7CsgPK2XVoer5w==",
+      "sourceRef": "npm:@ai-sdk/scaledown@3.0.5",
+      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
         "ExtractionModelV4",
         "ProviderV4"
       ],
-      "contractReview": "2026-11-22: reviewed the published source and declarations and the matching-release test diffs. Native evidence and explicitly retained coverage gaps are in Docs/Archive/WeeklyUpstreamAudit20261122.json."
+      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -74,7 +74,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-scaledown/Sources/SwiftAIScaleDown/ScaleDownProvider.swift",
-      "sha256": "6c74e5bfa1156d80afd133b8f9f42200184a101aa778f58db6b1f35310494aa8"
+      "sha256": "ccde59166d01320faae1a65296a36f284f603f8bbcb77c06af410b7c1634290d"
     },
     {
       "canonicalPath": "Packages/swift-ai-scaledown/Sources/SwiftAIScaleDown/ScaleDownState.swift",
@@ -86,7 +86,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-scaledown/Tests/SwiftAIScaleDownTests/ScaleDownDecisionUpstreamTests.swift",
-      "sha256": "ea60e891e1ce33ea1c18c2cd3e49364d7c12fae1c2e1fd6716e40fa7664f6f94"
+      "sha256": "30c304c968c32745b837aabe66e9352107921de3724d869a9159cdd49e15d52e"
     },
     {
       "canonicalPath": "Packages/swift-ai-scaledown/Tests/SwiftAIScaleDownTests/ScaleDownExtractionUpstreamTests.swift",
