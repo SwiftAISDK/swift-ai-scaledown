@@ -3,20 +3,20 @@
   "packages": [
     {
       "name": "@ai-sdk/scaledown",
-      "reviewedVersion": "3.0.5",
+      "reviewedVersion": "3.0.8",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-scaledown/Porting/upstream-tests.json; ScaleDownDecisionUpstreamTests.swift; ScaleDownExtractionUpstreamTests.swift; ScaleDownNativeTests.swift; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "Packages/swift-ai-scaledown/Porting/upstream-tests.json; ScaleDownDecisionUpstreamTests.swift; ScaleDownExtractionUpstreamTests.swift; ScaleDownNativeTests.swift; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "reviewed",
-      "archiveIntegrity": "sha512-ng5OVy0/81Qlqo4ANRpjz17wIUDYa2oE30RCl8AqtKUQytYEIHzkOBscSAMQnz0/oG4uzGDR7CsgPK2XVoer5w==",
-      "sourceRef": "npm:@ai-sdk/scaledown@3.0.5",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-Ah6EcgGxP3YTkFftgNb7J8EY6sGmqceVb+3Od+GCDQj3IJ/T0hgA/gGTXrKqhdgy3HMgIx01GtKveVrrI0ZyHw==",
+      "sourceRef": "npm:@ai-sdk/scaledown@3.0.8",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
         "ExtractionModelV4",
         "ProviderV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ]
 }

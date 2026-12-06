@@ -1,45 +1,45 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-scaledown",
-  "version": "1.1.1",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.2.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.7.0"
+      "from": "1.9.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/scaledown 3.0.3 to 3.0.5. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible request identity refresh."
+      "id": "weekly-upstream-20261206",
+      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/scaledown 3.0.8.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.7.0 to 1.9.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-scaledown",
   "upstream": [
     {
       "name": "@ai-sdk/scaledown",
-      "reviewedVersion": "3.0.5",
+      "reviewedVersion": "3.0.8",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-scaledown/Porting/upstream-tests.json; ScaleDownDecisionUpstreamTests.swift; ScaleDownExtractionUpstreamTests.swift; ScaleDownNativeTests.swift; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "Packages/swift-ai-scaledown/Porting/upstream-tests.json; ScaleDownDecisionUpstreamTests.swift; ScaleDownExtractionUpstreamTests.swift; ScaleDownNativeTests.swift; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "reviewed",
-      "archiveIntegrity": "sha512-ng5OVy0/81Qlqo4ANRpjz17wIUDYa2oE30RCl8AqtKUQytYEIHzkOBscSAMQnz0/oG4uzGDR7CsgPK2XVoer5w==",
-      "sourceRef": "npm:@ai-sdk/scaledown@3.0.5",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-Ah6EcgGxP3YTkFftgNb7J8EY6sGmqceVb+3Od+GCDQj3IJ/T0hgA/gGTXrKqhdgy3HMgIx01GtKveVrrI0ZyHw==",
+      "sourceRef": "npm:@ai-sdk/scaledown@3.0.8",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
         "ExtractionModelV4",
         "ProviderV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -58,11 +58,15 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-scaledown/Porting/map.json",
-      "sha256": "023c851af1fd7786935f85795fb040a4f2ced508af42c0cbf12ecb881410e179"
+      "sha256": "70a60d7fdc86718a95f36e3b01b298802096211af4c6372932ad7892558aba31"
     },
     {
       "canonicalPath": "Packages/swift-ai-scaledown/README.md",
       "sha256": "2a5b7a6d082f66ceb53ab150b9a190977364633822522380b6a3a0647c226d4b"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-scaledown/Sources/SwiftAIScaleDown/PublishedModelCapabilities.swift",
+      "sha256": "dedf95ed822d014d309b7f5bbdef22500f74b9f295b8a033a7d81a5bd1e9d979"
     },
     {
       "canonicalPath": "Packages/swift-ai-scaledown/Sources/SwiftAIScaleDown/ScaleDownDecisionModel.swift",
@@ -74,7 +78,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-scaledown/Sources/SwiftAIScaleDown/ScaleDownProvider.swift",
-      "sha256": "ccde59166d01320faae1a65296a36f284f603f8bbcb77c06af410b7c1634290d"
+      "sha256": "ef60b304e923ded1a12d5ba61d4aea3be4b31a509a347d7f2d6775dd7a98b6a4"
     },
     {
       "canonicalPath": "Packages/swift-ai-scaledown/Sources/SwiftAIScaleDown/ScaleDownState.swift",
@@ -86,7 +90,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-scaledown/Tests/SwiftAIScaleDownTests/ScaleDownDecisionUpstreamTests.swift",
-      "sha256": "30c304c968c32745b837aabe66e9352107921de3724d869a9159cdd49e15d52e"
+      "sha256": "fc3a345563648eaff2c4380b8514de927e96027ceaf6fbe7118a9c4900e67186"
     },
     {
       "canonicalPath": "Packages/swift-ai-scaledown/Tests/SwiftAIScaleDownTests/ScaleDownExtractionUpstreamTests.swift",

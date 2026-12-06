@@ -16,6 +16,7 @@
   ],
   "swift": {
     "sources": [
+      "Sources/SwiftAIScaleDown/PublishedModelCapabilities.swift",
       "Sources/SwiftAIScaleDown/ScaleDownDecisionModel.swift",
       "Sources/SwiftAIScaleDown/ScaleDownExtractionModel.swift",
       "Sources/SwiftAIScaleDown/ScaleDownProvider.swift",
