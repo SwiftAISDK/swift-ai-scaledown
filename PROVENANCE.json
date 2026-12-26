@@ -1,45 +1,45 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-scaledown",
-  "version": "1.2.1",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.2.2",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Refresh the @ai-sdk/scaledown request identity to 3.0.12.",
-      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
+      "id": "weekly-upstream-20261226",
+      "notes": "Refresh @ai-sdk/scaledown request identification.",
+      "compatibility": "Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-scaledown",
   "upstream": [
     {
       "name": "@ai-sdk/scaledown",
-      "reviewedVersion": "3.0.12",
+      "reviewedVersion": "3.0.19",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-scaledown/Porting/upstream-tests.json; ScaleDownDecisionUpstreamTests.swift; ScaleDownExtractionUpstreamTests.swift; ScaleDownNativeTests.swift; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
-      "reviewStatus": "reviewed",
-      "archiveIntegrity": "sha512-mgMNxDXeXFB2lOa7BkWhjPjABqVuXr9grhZi6RW0wc3nHzWsGPz8jFb83XfjxCFs6EukTxTpD0k2XpIZ3D9atQ==",
-      "sourceRef": "npm:@ai-sdk/scaledown@3.0.12",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "evidence": "Packages/swift-ai-scaledown/Porting/map.json and the package test suite. Matching-release comparison for 3.0.12 to 3.0.19.",
+      "reviewStatus": "imported-reviewed-with-gaps",
+      "archiveIntegrity": "sha512-VCHRl5aJCz21NNe8AF8IWLLArrnmAWppai5YFob2dx5FwVbfcrW63aecVGgC+AomVQRUM+dEmabnFzmAwHL8lw==",
+      "sourceRef": "npm:@ai-sdk/scaledown@3.0.19",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
         "ExtractionModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/scaledown request identity to 3.0.12."
+      "contractReview": "The published runtime matches after normalizing the version, whitespace and comments. Refresh the request identity. TypeScript model option inference is specific to the upstream API."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -78,7 +78,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-scaledown/Sources/SwiftAIScaleDown/ScaleDownProvider.swift",
-      "sha256": "bcf00ccc2b667e1b27c0766acaced4acf2d3edd27220a8ca746d9e97d62e0e4b"
+      "sha256": "1b1adcfd1770d0f6b23146acfc44bcc363bcc891f0c70d4376cbb81ac7b11201"
     },
     {
       "canonicalPath": "Packages/swift-ai-scaledown/Sources/SwiftAIScaleDown/ScaleDownState.swift",
@@ -90,7 +90,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-scaledown/Tests/SwiftAIScaleDownTests/ScaleDownDecisionUpstreamTests.swift",
-      "sha256": "db4348545146fba473818f260e5ccbe96f9dbe067e35d89d05b8f965f97120e5"
+      "sha256": "9cb1f40226c32a873423d8eaad5f14c43e73d9c6744d35313e0f1366b913c2a6"
     },
     {
       "canonicalPath": "Packages/swift-ai-scaledown/Tests/SwiftAIScaleDownTests/ScaleDownExtractionUpstreamTests.swift",
